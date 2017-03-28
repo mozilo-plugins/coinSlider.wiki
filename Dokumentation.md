@@ -10,7 +10,7 @@ Folgende Vorraussetzungen sind für das coinSlider Plugin notwendig:
 - Aktiviertes Javascript im Browser
 
 ## Download
-[coinSlider.zip](https://github.com/devmount-mozilo/coinSlider/archive/master.zip) [~33 KB]
+[coinSlider-master.zip](https://github.com/devmount-mozilo/coinSlider/archive/master.zip) [~33 KB]
 
 ## Installation
 
